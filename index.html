@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lalingi | Authentic Iraqi Taste in Riyadh</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;900&family=Almarai:wght@400;700;800&family=Readex+Pro:wght@400;500;600;700&family=Rubik:wght@400;500;700;900&family=El+Messiri:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Reem+Kufi:wght@400;600;700&family=Markazi+Text:wght@400;600;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- DEV TOOL: Arabic font picker (remove for production) -->
+    <div id="font-dev-tool" dir="ltr">
+        <label>AR font:</label>
+        <select id="font-dev-select">
+            <option value="Cairo">Cairo</option>
+            <option value="Amiri">Amiri (serif)</option>
+            <option value="Tajawal">Tajawal</option>
+            <option value="Almarai">Almarai</option>
+            <option value="Readex Pro">Readex Pro</option>
+            <option value="Rubik">Rubik</option>
+            <option value="El Messiri">El Messiri</option>
+            <option value="Reem Kufi">Reem Kufi</option>
+            <option value="Markazi Text">Markazi Text (serif)</option>
+            <option value="Noto Sans Arabic">Noto Sans Arabic (original)</option>
+        </select>
+        <label style="margin-left:.5rem;">Weight:</label>
+        <select id="font-dev-weight">
+            <option value="400">400</option>
+            <option value="600">600</option>
+            <option value="700" selected>700</option>
+            <option value="900">900</option>
+        </select>
+        <button id="font-dev-close" title="Hide picker">×</button>
+    </div>
+
+    <header id="header">
+        <a href="#" class="logo">
+            <img src="assets/logo/Logo.png" alt="Lalingi Logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#dishes">Signature Dishes</a></li>
+                <li><a href="#atmosphere">Atmosphere</a></li>
+                <li><a href="#visit">Visit Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <a href="tel:+966555036792" class="btn-primary">Call Now</a>
+            <button class="lang-toggle">EN</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="reveal arabic-text">المذاق العراقي الحقيقي الآن في الرياض</h1>
+                <p class="reveal">Real Iraqi Taste in Riyadh</p>
+                <div class="hero-divider reveal"></div>
+                <h3 class="reveal arabic-text">لمة عراقية، أجواء بغدادية، وأطباق بطعم البيت</h3>
+                <div class="hero-btns reveal">
+                    <a href="#visit" class="btn-primary">View Location</a>
+                    <a href="#dishes" class="btn-outline">Explore Dishes</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Statement -->
+        <section id="story">
+            <div class="brand-split">
+                <div class="brand-text reveal">
+                    <h3 class="arabic-text">لالنگي مو بس مطعم… هو لمة، جو بغدادي، وطعم يرجعك للبيت</h3>
+                    <p>Lalingi is more than a restaurant. It is a gathering, a Baghdadi atmosphere, and a taste that feels like home.</p>
+                </div>
+                <div class="brand-image reveal">
+                    <img src="assets/images/brand.png" alt="Iraqi Tea and Bread">
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Dishes -->
+        <section id="dishes">
+            <div class="section-title reveal">
+                <h2 class="arabic-text">أطباقنا المميزة</h2>
+                <p>Signature Dishes</p>
+            </div>
+            <div class="dishes-grid">
+                <!-- Dish 1 -->
+                <div class="dish-card reveal">
+                    <img src="assets/images/dish-kebab.png" alt="Pistachio Kebab">
+                    <div class="dish-overlay">
+                        <h4 class="dish-name-ar">كباب لالنگي بالفستق</h4>
+                        <p class="dish-name-en">Lalingi Pistachio Kebab</p>
+                        <p class="dish-desc">Fresh, smoky, and unmistakably Iraqi.</p>
+                    </div>
+                </div>
+                <!-- Dish 2 -->
+                <div class="dish-card reveal">
+                    <img src="assets/images/dish-masgouf.png" alt="Masgouf">
+                    <div class="dish-overlay">
+                        <h4 class="dish-name-ar">سمچ مسگوف</h4>
+                        <p class="dish-name-en">Masgouf</p>
+                        <p class="dish-desc">Charcoal-grilled Iraqi fish with a bold traditional character.</p>
+                    </div>
+                </div>
+                <!-- Dish 3 -->
+                <div class="dish-card reveal">
+                    <img src="assets/images/dish-dolma.png" alt="Dolma">
+                    <div class="dish-overlay">
+                        <h4 class="dish-name-ar">دولمة عراقية</h4>
+                        <p class="dish-name-en">Iraqi Dolma</p>
+                        <p class="dish-desc">Rich, comforting, and made for sharing.</p>
+                    </div>
+                </div>
+                <!-- Dish 4 -->
+                <div class="dish-card reveal">
+                    <img src="assets/images/dish-quzi.png" alt="Quzi">
+                    <div class="dish-overlay">
+                        <h4 class="dish-name-ar">قوزي</h4>
+                        <p class="dish-name-en">Quzi</p>
+                        <p class="dish-desc">A classic Iraqi feast, slow-cooked and deeply satisfying.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atmosphere Section -->
+        <section id="atmosphere">
+            <div class="atmosphere-split">
+                <div class="atmo-images reveal">
+                    <img src="assets/images/hero.png" alt="Atmosphere 1">
+                </div>
+                <div class="atmo-text reveal">
+                    <h2 class="arabic-text">الأجواء البغدادية تبدأ من أول لحظة</h2>
+                    <p>Cardamom tea, warm bread, and a place made for gathering</p>
+                    <a href="#visit" class="btn-primary" style="margin-top: 2rem; display: inline-block;">Visit Lalingi</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail Strip -->
+        <div class="detail-strip reveal">
+            <div class="detail-item">
+                <h4 class="arabic-text">خبز حار</h4>
+                <p>Hot Bread</p>
+            </div>
+            <div class="detail-item">
+                <h4 class="arabic-text">شاي مهيل</h4>
+                <p>Iraqi Tea</p>
+            </div>
+            <div class="detail-item">
+                <h4 class="arabic-text">قهوة تركية</h4>
+                <p>Turkish Coffee</p>
+            </div>
+        </div>
+
+        <!-- Family Section -->
+        <section style="text-align: center;">
+            <div class="reveal">
+                <h2 class="arabic-text" style="font-size: 3.5rem;">ما تحلى اللمة إلا بلالنگي</h2>
+                <p style="font-size: 1.5rem; color: var(--accent-gold-light);">The gathering feels complete at Lalingi</p>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="visit">
+             <div class="location-grid">
+                <div class="location-info reveal">
+                    <h2 class="arabic-text">تفضلوا بزيارتنا</h2>
+                    <p style="margin-bottom: 2rem;">2887 Al Urubah Rd, Sulimaniyah, Riyadh 12245</p>
+                    <p><strong>Phone:</strong> +966 55 503 6792</p>
+                    <p><strong>Hours:</strong> Open daily 1 PM - 12 AM</p>
+                    <div style="margin-top: 2.5rem; display: flex; gap: 1rem;">
+                        <a href="https://maps.google.com" target="_blank" class="btn-primary">Get Directions</a>
+                        <a href="tel:+966555036792" class="btn-outline">Call Now</a>
+                    </div>
+                </div>
+                <div class="map-preview reveal">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3624.28566592434!2d46.681457!3d24.7170712!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f0303d1fc3db1%3A0x85e5dd07b656f502!2sLalingi!5e0!3m2!1sen!2ssa!4v1742718663842!5m2!1sen!2ssa" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+             </div>
+        </section>
+
+        <!-- Instagram Section -->
+        <section class="instagram-section">
+            <div class="insta-widget-container reveal">
+                <div class="insta-header">
+                    <img src="assets/logo/Logo.png" alt="Lalingi" class="insta-pfp">
+                    <div class="insta-user-info">
+                        <h3>Lalingi Restaurant</h3>
+                        <a href="https://www.instagram.com/lalingisa/" target="_blank">@lalingisa</a>
+                    </div>
+                    <a href="https://www.instagram.com/lalingisa/" target="_blank" class="btn-follow">Follow</a>
+                </div>
+            <!-- Behold live Instagram feed. Replace data-feed-id with the ID from your Behold dashboard. -->
+            <div class="instagram-grid reveal">
+                <behold-widget feed-id="PFdlbYK0hG8NPGckKUWb"></behold-widget>
+            </div>
+            <div class="insta-footer">
+                <p class="arabic-text" style="font-size: 1.2rem; color: var(--accent-gold-light); margin-bottom: 1rem;">كل الهلا اغاتي.. ننتظركم بشوق</p>
+                <a href="https://www.instagram.com/lalingisa/" target="_blank" class="btn-view-all">View all on Instagram</a>
+            </div>
+           </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="footer-logo">
+            <img src="assets/logo/Logo.png" alt="Lalingi Logo">
+        </a>
+        <p>Authentic Iraqi food and Baghdadi atmosphere in Riyadh</p>
+        <ul class="footer-links">
+            <li><a href="https://www.instagram.com/lalingisa/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+            <li><a href="http://facebook.com/lalingisa" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=966555036792" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+        </ul>
+        <p style="font-size: 0.8rem; color: var(--text-muted);">&copy; 2024 Lalingi Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="https://w.behold.so/widget.js"></script>
+    <script src="script.js"></script>
+    <script src="font-dev-tool.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Firebase deploy cache
+.firebase/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
